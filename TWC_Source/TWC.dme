@@ -1,0 +1,161 @@
+// DM Environment file for Icu.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Icons"
+#define FILE_DIR "Icons/bases"
+#define FILE_DIR "Icons/bases/enemies"
+#define FILE_DIR "Icons/bases/npc"
+#define FILE_DIR "Icons/bases/player"
+#define FILE_DIR "Icons/bases/player/clan"
+#define FILE_DIR "Icons/environment"
+#define FILE_DIR "Icons/environment/obj"
+#define FILE_DIR "Icons/environment/obj/doors"
+#define FILE_DIR "Icons/environment/obj/potions"
+#define FILE_DIR "Icons/environment/turf"
+#define FILE_DIR "Icons/environment/turf/floors"
+#define FILE_DIR "Icons/environment/walls"
+#define FILE_DIR "Icons/hud"
+#define FILE_DIR "Icons/hud/login"
+#define FILE_DIR "Icons/img"
+#define FILE_DIR "Icons/items"
+#define FILE_DIR "Icons/items/food"
+#define FILE_DIR "Icons/items/wearables"
+#define FILE_DIR "Icons/items/wearables/brooms"
+#define FILE_DIR "Icons/items/wearables/hats"
+#define FILE_DIR "Icons/items/wearables/masks"
+#define FILE_DIR "Icons/items/wearables/scarves"
+#define FILE_DIR "Icons/items/wearables/scarves/community"
+#define FILE_DIR "Icons/items/wearables/shoes"
+#define FILE_DIR "Icons/items/wearables/wands"
+#define FILE_DIR "Icons/items/wearables/wigs"
+#define FILE_DIR "Sound"
+#define FILE_DIR "Triwizard"
+// END_FILE_DIR
+#define FILE_DIR Icons
+#define FILE_DIR Icons/bases
+#define FILE_DIR Icons/bases/enemies
+#define FILE_DIR Icons/bases/npc
+#define FILE_DIR Icons/bases/player
+#define FILE_DIR Icons/bases/player/clan
+#define FILE_DIR Icons/environment/
+#define FILE_DIR Icons/environment/obj
+#define FILE_DIR Icons/environment/obj/doors
+#define FILE_DIR Icons/environment/obj/potions
+#define FILE_DIR Icons/environment/turf
+#define FILE_DIR Icons/environment/turf/floors
+#define FILE_DIR Icons/environment/walls
+#define FILE_DIR Icons/items/wearables
+#define FILE_DIR Icons/items/wearables/scarves
+#define FILE_DIR Icons/items/wearables/scarves/community
+#define FILE_DIR Icons/items/wearables/wigs
+#define FILE_DIR Icons/items/wearables/shoes
+#define FILE_DIR Icons/items/wearables/wands
+#define FILE_DIR Icons/items/wearables/hats
+#define FILE_DIR Icons/items/wearables/brooms
+#define FILE_DIR Icons/items/wearables/masks
+#define FILE_DIR Icons/items
+#define FILE_DIR Icons/items/food
+#define FILE_DIR Icons/hud
+#define FILE_DIR Icons/hud/login
+#define FILE_DIR Sound
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include <audeuro\inireader2\INI Reader 2\INI Reader 2.dme>
+#include <rotem12\colormatrix\ColorMatrix.dme>
+#include <rotem12\lightning\Lightning.dme>
+#include <stephen001\eventscheduling\Events\Events.dme>
+#include <stephen001\log4dm\log4dm.dme>
+#include <theodis\pathfinder\Pathfinder.dme>
+#include <theodis\priorityqueue\PriorityQueue.dme>
+#include "potinf.dmf"
+#include "world.dmm"
+#include "Code\_Consts.dm"
+#include "Code\Actionbar.dm"
+#include "Code\Animagus.dm"
+#include "Code\Announce.dm"
+#include "Code\areas.dm"
+#include "Code\Arial7pt.dm"
+#include "Code\Auction.dm"
+#include "Code\backpack.dm"
+#include "Code\Changelog.dm"
+#include "Code\Class.dm"
+#include "Code\commands.dm"
+#include "Code\Conjuration.dm"
+#include "Code\Cronicles.dm"
+#include "Code\Daily Prophet.dm"
+#include "Code\DJ.dm"
+#include "Code\dmifontplus.dm"
+#include "Code\Drag and Drop.dm"
+#include "Code\Dueling.dm"
+#include "Code\dungeons.dm"
+#include "Code\enchanting.dm"
+#include "Code\EXP.dm"
+#include "Code\extra.dm"
+#include "Code\Flying.dm"
+#include "Code\Food Sample.dm"
+#include "Code\Furniture.dm"
+#include "Code\GMcodes.dm"
+#include "Code\GMEvents.dm"
+#include "Code\HGM Day Night system.dm"
+#include "Code\Hogwarts Entrance.dm"
+#include "Code\HogwartsDoorsandWalls.dm"
+#include "Code\HTML.dm"
+#include "Code\input.dm"
+#include "Code\items.dm"
+#include "Code\Joke Shop Items.dm"
+#include "Code\Level Code.dm"
+#include "Code\Login.dm"
+#include "Code\longapparate.dm"
+#include "Code\Matchmaking.dm"
+#include "Code\minimap.dm"
+#include "Code\Movement.dm"
+#include "Code\NPCs.dm"
+#include "Code\ParticleEmitter.dm"
+#include "Code\Party.dm"
+#include "Code\Pets.dm"
+#include "Code\PM.dm"
+#include "Code\Potions.dm"
+#include "Code\Prom.dm"
+#include "Code\Quidditch.dm"
+#include "Code\RandomEvents.dm"
+#include "Code\Region.dm"
+#include "Code\RemovedStuff.dm"
+#include "Code\resize.dm"
+#include "Code\Revoke.dm"
+#include "Code\rust_g.dm"
+#include "Code\sandbox.dm"
+#include "Code\Shops.dm"
+#include "Code\signs.dm"
+#include "Code\Spellbook.dm"
+#include "Code\Spellcrafting.dm"
+#include "Code\Spells.dm"
+#include "Code\Statues.dm"
+#include "Code\StatusEffects.dm"
+#include "Code\Summoning.dm"
+#include "Code\swapmaps.dm"
+#include "Code\Teach.dm"
+#include "Code\time.dm"
+#include "Code\Trade.dm"
+#include "Code\verbs.dm"
+#include "Code\world.topic.dm"
+#include "Code\AI\enemies drops.dm"
+#include "Code\AI\enemies logic.dm"
+#include "Code\AI\enemies.dm"
+#include "Code\DiscordHook\DiscordWebhook.dm"
+#include "Code\Quests\QuestAI.dm"
+#include "Code\Quests\QuestNPCs.dm"
+#include "Code\Quests\Quests.dm"
+#include "Code\Quests\QuestScripts.dm"
+#include "Code\Reputation\Clans.dm"
+#include "Code\Reputation\Guilds.dm"
+#include "Triwizard\Triwizard.dm"
+#include "Code\SaveSystem.dm"
+// END_INCLUDE
